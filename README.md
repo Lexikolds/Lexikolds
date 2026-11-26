@@ -1,4 +1,4 @@
-Sobre Mi
+# Sobre Mi:
 Ingeniero en Informática con enfoque en desarrollo Full Stack, automatización de infraestructura y ciberseguridad operativa. Cuento con experiencia profesional en desarrollo backend (Node.js, TypeScript, Python) y soporte TI en entornos empresariales críticos, combinando la creación de software escalable con la administración de sistemas y redes. Actualmente desarrollo soluciones orientadas a la gestión de posturas de seguridad, hardening de endpoints y optimización de flujos ITSM, utilizando stacks modernos como React, PostgreSQL, Prisma y Docker.
 
 
